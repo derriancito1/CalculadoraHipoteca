@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ToolbarIconWhite" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">#FFFFFF</item> <!-- Color del título -->
+        <item name="android:colorControlNormal">#FFFFFF</item> <!-- Color de íconos -->
+    </style>
+
+</resources>

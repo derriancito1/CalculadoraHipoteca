@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CalculadoraHipoteca</string>
+    <!-- ID de la aplicación AdMob -->
+    <string name="admob_app_id">ca-app-pub-9001957420901694~3924489409</string>
+
+    <!-- ID de unidad de anuncio tipo banner -->
+    <string name="admob_banner_unit_id">ca-app-pub-9001957420901694/2016844501</string>
+
+    <string name="info_text">
+    &#x1F4CC; Aspectos importantes del cálculo hipotecario:\n\n
+    1. El pago mensual se calcula con base en:\n
+    - Monto del préstamo\n
+    - Tasa de interés anual\n
+    - Plazo en años\n\n
+    2. El resultado es un estimado del pago mensual que incluye capital e intereses.\n\n
+    3. Muchos bancos también cobran:\n
+    - Comisión por apertura\n
+    - Seguros (vida, desempleo, daños)\n
+    - Gastos notariales y administrativos\n\n
+    Estas comisiones se pueden sumar al pago mensual dependiendo del banco o del producto hipotecario.\n\n
+    \u2705 Este simulador NO incluye automáticamente esas comisiones, ya que varían entre instituciones.\n\n
+    🧮 Usa este cálculo como referencia, pero consulta directamente con tu banco para conocer el monto total exacto.
+
+</string>
+
+</resources>
